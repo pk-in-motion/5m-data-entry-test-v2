@@ -18,11 +18,11 @@ Snippet 1
 
 (a) What does this print? Write the exact value.
 
-    Answer:
+    Answer: to print 'total' which is the calculation of numbers in the loop
 
 (b) In one sentence, describe in plain English what this loop computes.
 
-    Answer:
+    Answer: adding numbers in the array which is higher than 4 and make it in total
 
 ------------------------------------------------------------------
 Snippet 2
@@ -37,6 +37,6 @@ Snippet 2
 (c) Write the two lines this program prints, in order.
 
     Answer:
-    Line 1:
-    Line 2:
+    Line 1: Hello, world!
+    Line 2: Hello, Ada!
 """

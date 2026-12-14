@@ -32,5 +32,5 @@ Step 6 (short answer). You run `git status` and it says
 `Changes not staged for commit`. In one sentence, what does that tell you,
 and which command moves a file from there into the next commit?
 
-    Answer:
+    Answer: my changes in the local files are not staged for commit to the main branch and the cmd to move the file: git add
 """
